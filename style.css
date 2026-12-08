@@ -1,0 +1,294 @@
+
+/*page*/
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 30px;
+}
+
+/*top*/
+
+.top-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/*left*/
+
+.left-panel {
+    width: 60%;
+}
+
+/*input manager*/
+
+.input-section {
+    margin-top: 20px;
+}
+
+input,
+button {
+    padding: 10px;
+    margin: 5px;
+}
+
+/*my boy chester is here*/
+
+.chester-area {
+    width: 300px;
+    text-align: center;
+}
+
+#chester {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    animation: floatChester 3s ease-in-out infinite;
+}
+
+
+/*float mechanic*/
+
+@keyframes floatChester {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/*speech bubble*/
+
+#speechBubble {
+    margin-top: 10px;
+    background: white;
+    color: black;
+    padding: 15px;
+    border-radius: 15px;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0,0,0,.2);
+    text-align: center;
+}
+
+/*task list*/
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    width: 80%;
+    margin: 50px auto;
+}
+
+.task {
+    background: white;
+    color: black;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.15);
+}
+
+    .task img {
+        max-width: 125px;
+        max-height: 125px;
+        width: auto;
+        height: auto;
+        border-radius: 10px;
+        border: 2px solid #ccc;
+        margin-top: 10px;
+    }
+
+/*completed tasks*/
+
+.completed {
+    opacity: .6;
+    text-decoration: line-through;
+}
+
+/*pinned tasks*/
+
+.pinned {
+    border: 3px solid gold;
+}
+
+/*bottom*/
+
+.bottom-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 80px;
+}
+
+/*statistics*/
+
+.stats {
+    width: 250px;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.2);
+}
+
+/*themes*/
+
+.theme-controls {
+    width: 250px;
+    padding: 10px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.2);
+    text-align: center;
+}
+
+/*clear button*/
+
+.clear-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/*dark mode (essential)*/
+
+.dark {
+    background: #1f1f1f;
+    color: white;
+}
+
+    .dark .task {
+        background: #333;
+        color: white;
+    }
+
+    .dark .stats {
+        background: #333;
+        color: white;
+    }
+
+    .dark .theme-controls {
+        background: #333;
+        color: white;
+    }
+
+    .dark #speechBubble {
+        background: #333;
+        color: white;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+
+COURSE CHAPTERS USED IN CSS
+
+
+CHAPTER 4 - CSS BASIC STYLING
+
+Used For:
+
+- Class selectors
+- ID selectors
+- Colors
+- Margins
+- Padding
+- Borders
+- Border radius
+- Width and height
+- Box shadows
+
+Examples:
+
+.task
+
+.stats
+
+.theme-controls
+
+#chester
+
+#speechBubble
+
+background
+
+color
+
+border
+
+box-shadow
+
+
+-----------------------------------------------------
+
+EXTERNAL FEATURES AND CODE (Done for Extra Points, researched on YouTube or W3schools)
+
+Used For:
+
+display:flex
+
+justify-content
+
+align-items
+
+@keyframes
+
+animation
+
+object-fit
+
+
+*/
