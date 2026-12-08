@@ -34,8 +34,20 @@ Separate User Task Storage
 
 CHALLENGES:
 
-Implementing image uploads.
-Managing localStorage limits.
-Creating separate storage for different users.
-Adding PHP authentication and sessions.
-Building dynamic task rendering.
+Image Uploads:
+Implementing image uploads was challenging because large files could exceed localStorage limits, so file size validation was added to prevent storage errors.
+
+User Authentication:
+Authentication was added using PHP sessions to ensure that only authorized users could access the task manager.
+
+Task Persistence:
+Making tasks remain available after refreshing the page was solved using localStorage and JSON serialization.
+
+Countdown Timers:
+Keeping timers updated in real time was accomplished using JavaScript's setInterval() function.
+
+Theme Customization:
+Allowing users to switch themes and personalize backgrounds required combining CSS styling with JavaScript event handling.
+
+Statistics Tracking:
+Calculating completion rates and keeping statistics accurate was handled by dynamically recalculating values whenever tasks changed.
